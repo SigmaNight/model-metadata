@@ -51,6 +51,174 @@
       }
     },
     {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "created": 1796996550,
+      "description": "Provided by OpenRouter: GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work, with stronger visual understanding and better collaboration on long projects. OpenAI reports new highs on Terminal-Bench 4.1 and Vals Code Migration, and faster standard and fast modes than GPT-6.2 Astra at the same price.",
+      "architecture": {
+        "modality": "text+image+file+audio->text",
+        "input_modalities": ["file", "image", "text", "audio"],
+        "output_modalities": ["text"],
+        "tokenizer": "GPT",
+        "instruct_type": null
+      },
+      "top_provider": {
+        "context_length": 1050000,
+        "max_completion_tokens": 128000,
+        "is_moderated": true
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "default_parameters": {},
+      "expiration_date": null,
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": ["max", "xhigh", "high", "medium", "low"],
+        "default_effort": "medium",
+        "default_enabled": true,
+        "supports_max_tokens": false
+      },
+      "benchmarks": {
+        "design_arena": [
+          {
+            "arena": "agents",
+            "category": "androidnative",
+            "elo": 1386,
+            "win_rate": 74,
+            "rank": 1
+          },
+          {
+            "arena": "agents",
+            "category": "blender3d",
+            "elo": 1617,
+            "win_rate": 91.8,
+            "rank": 1
+          },
+          {
+            "arena": "agents",
+            "category": "codetovideo",
+            "elo": 1510,
+            "win_rate": 88,
+            "rank": 1
+          },
+          {
+            "arena": "agents",
+            "category": "mobileapps",
+            "elo": 1349,
+            "win_rate": 68.1,
+            "rank": 1
+          },
+          {
+            "arena": "agents",
+            "category": "pdf",
+            "elo": 1307,
+            "win_rate": 67.8,
+            "rank": 2
+          },
+          {
+            "arena": "agents",
+            "category": "python-pptxslides",
+            "elo": 1274,
+            "win_rate": 69.3,
+            "rank": 4
+          },
+          {
+            "arena": "agents",
+            "category": "spreadsheet",
+            "elo": 1073,
+            "win_rate": 50,
+            "rank": 31
+          },
+          {
+            "arena": "agents",
+            "category": "webapps",
+            "elo": 1361,
+            "win_rate": 62.5,
+            "rank": 1
+          },
+          {
+            "arena": "models",
+            "category": "3d",
+            "elo": 1578,
+            "win_rate": 71.9,
+            "rank": 1
+          },
+          {
+            "arena": "models",
+            "category": "codecategories",
+            "elo": 1529,
+            "win_rate": 67.7,
+            "rank": 1
+          },
+          {
+            "arena": "models",
+            "category": "gamedev",
+            "elo": 1640,
+            "win_rate": 87.5,
+            "rank": 1
+          },
+          {
+            "arena": "models",
+            "category": "website",
+            "elo": 1434,
+            "win_rate": 60,
+            "rank": 1
+          }
+        ],
+        "artificial_analysis": {
+          "intelligence_index": 61,
+          "coding_index": null,
+          "agentic_index": null,
+          "finance_and_accounting_index": 63,
+          "strategy_and_ops_index": 66,
+          "legal_index": 61,
+          "healthcare_and_medical_index": 58,
+          "engineering_index": 65,
+          "economics_index": 65,
+          "cyber_index": null,
+          "openness_index": null,
+          "multilingual_index": null,
+          "decision_index": null,
+          "coding_agent_index": 55
+        }
+      },
+      "pricing": {
+        "prompt": "0.000008",
+        "completion": "0.00004",
+        "input_cache_read": "0.0000004",
+        "input_cache_write": "0.00001",
+        "input_cache_write_1h": "0",
+        "image": "0",
+        "image_output": "0",
+        "request": "0",
+        "audio": "0",
+        "audio_output": "0",
+        "input_audio_cache": "0",
+        "web_search": "0.01",
+        "internal_reasoning": "0",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000016",
+            "completion": "0.00006",
+            "input_cache_read": "0.0000008",
+            "input_cache_write": "0.00002"
+          }
+        ]
+      }
+    },
+    {
       "id": "gpt-6.2-astra-pro",
       "name": "GPT-6.2 Astra Pro",
       "created": 1794938432,
@@ -65,7 +233,7 @@
       "top_provider": {
         "context_length": 1050000,
         "max_completion_tokens": 128000,
-        "is_moderated": false
+        "is_moderated": true
       },
       "supported_parameters": [
         "include_reasoning",
@@ -129,7 +297,7 @@
       "top_provider": {
         "context_length": 1050000,
         "max_completion_tokens": 128000,
-        "is_moderated": false
+        "is_moderated": true
       },
       "supported_parameters": [
         "include_reasoning",
@@ -156,19 +324,20 @@
       "benchmarks": {
         "design_arena": [],
         "artificial_analysis": {
-          "intelligence_index": 62.1,
+          "intelligence_index": null,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 60.9,
-          "strategy_and_ops_index": 63.3,
-          "legal_index": 58.7,
-          "healthcare_and_medical_index": 57,
-          "engineering_index": 66.6,
-          "economics_index": 61.1,
-          "cyber_index": 40.8,
+          "finance_and_accounting_index": null,
+          "strategy_and_ops_index": null,
+          "legal_index": null,
+          "healthcare_and_medical_index": 56,
+          "engineering_index": 62,
+          "economics_index": null,
+          "cyber_index": 41,
           "openness_index": null,
           "multilingual_index": null,
-          "decision_index": null
+          "decision_index": null,
+          "coding_agent_index": 53
         }
       },
       "pricing": {
@@ -211,7 +380,7 @@
       "top_provider": {
         "context_length": 1050000,
         "max_completion_tokens": 128000,
-        "is_moderated": false
+        "is_moderated": true
       },
       "supported_parameters": [
         "include_reasoning",
@@ -302,19 +471,20 @@
       "benchmarks": {
         "design_arena": [],
         "artificial_analysis": {
-          "intelligence_index": 57.3,
+          "intelligence_index": 54,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 57.2,
-          "strategy_and_ops_index": 59.4,
-          "legal_index": 55,
-          "healthcare_and_medical_index": 53.3,
-          "engineering_index": 61.2,
-          "economics_index": 57.4,
-          "cyber_index": 37.7,
+          "finance_and_accounting_index": 58,
+          "strategy_and_ops_index": 59,
+          "legal_index": 56,
+          "healthcare_and_medical_index": 53,
+          "engineering_index": 57,
+          "economics_index": 60,
+          "cyber_index": 38,
           "openness_index": null,
           "multilingual_index": null,
-          "decision_index": null
+          "decision_index": null,
+          "coding_agent_index": 50
         }
       },
       "pricing": {
@@ -338,6 +508,77 @@
             "completion": "0.000015",
             "input_cache_read": "0.0000002",
             "input_cache_write": "0.000005"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpt-5.6-cyber",
+      "name": "GPT-5.6 Cyber",
+      "created": 1793287256,
+      "description": "Provided by OpenRouter: GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It accepts text and image input, produces text, supports reasoning, and has a 400K-token context window.",
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": ["text", "image"],
+        "output_modalities": ["text"],
+        "tokenizer": "GPT",
+        "instruct_type": null
+      },
+      "top_provider": {
+        "context_length": 400000,
+        "max_completion_tokens": 128000,
+        "is_moderated": true
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "default_parameters": {
+        "temperature": null,
+        "top_p": null,
+        "top_k": null,
+        "frequency_penalty": null,
+        "presence_penalty": null,
+        "repetition_penalty": null
+      },
+      "expiration_date": null,
+      "reasoning": {
+        "mandatory": false,
+        "supported_efforts": ["max", "xhigh", "high", "medium", "low", "none"],
+        "default_effort": "medium",
+        "default_enabled": true,
+        "supports_max_tokens": false
+      },
+      "knowledge_cutoff": "2026-02-16",
+      "pricing": {
+        "prompt": "0.0000125",
+        "completion": "0.000075",
+        "input_cache_read": "0.00000125",
+        "input_cache_write": "0.000015625",
+        "input_cache_write_1h": "0",
+        "image": "0",
+        "image_output": "0",
+        "request": "0",
+        "audio": "0",
+        "audio_output": "0",
+        "input_audio_cache": "0",
+        "web_search": "0.01",
+        "internal_reasoning": "0",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000025",
+            "completion": "0.0001125",
+            "input_cache_read": "0.0000025",
+            "input_cache_write": "0.00003125"
           }
         ]
       }
@@ -455,19 +696,20 @@
       "benchmarks": {
         "design_arena": [],
         "artificial_analysis": {
-          "intelligence_index": 51.3,
+          "intelligence_index": 47,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 49,
+          "finance_and_accounting_index": 52,
           "strategy_and_ops_index": 50,
-          "legal_index": 46.4,
-          "healthcare_and_medical_index": 44.7,
-          "engineering_index": 54.7,
-          "economics_index": 48.5,
+          "legal_index": 48,
+          "healthcare_and_medical_index": 45,
+          "engineering_index": 49,
+          "economics_index": 51,
           "cyber_index": null,
           "openness_index": null,
           "multilingual_index": null,
-          "decision_index": null
+          "decision_index": null,
+          "coding_agent_index": 49
         }
       },
       "pricing": {
@@ -610,116 +852,131 @@
           {
             "arena": "agents",
             "category": "androidnative",
-            "elo": 1190,
-            "win_rate": 48.8,
-            "rank": 15
+            "elo": 1178,
+            "win_rate": 48.2,
+            "rank": 19
           },
           {
             "arena": "agents",
             "category": "blender3d",
-            "elo": 1239,
-            "win_rate": 60.1,
-            "rank": 2
+            "elo": 1217,
+            "win_rate": 59.5,
+            "rank": 3
           },
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 1191,
-            "win_rate": 54.5,
-            "rank": 15
+            "elo": 1146,
+            "win_rate": 52.7,
+            "rank": 19
+          },
+          {
+            "arena": "agents",
+            "category": "fullstack",
+            "elo": 1299,
+            "win_rate": 46.9,
+            "rank": 17
           },
           {
             "arena": "agents",
             "category": "mobileapps",
-            "elo": 1224,
-            "win_rate": 52.8,
-            "rank": 14
+            "elo": 1211,
+            "win_rate": 52.2,
+            "rank": 20
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1128,
-            "win_rate": 42.5,
-            "rank": 37
+            "elo": 1153,
+            "win_rate": 45.8,
+            "rank": 34
           },
           {
             "arena": "agents",
             "category": "spreadsheet",
-            "elo": 1205,
-            "win_rate": 41.3,
-            "rank": 14
+            "elo": 1192,
+            "win_rate": 41.9,
+            "rank": 19
           },
           {
             "arena": "agents",
             "category": "webapps",
-            "elo": 1279,
-            "win_rate": 57.1,
-            "rank": 7
+            "elo": 1255,
+            "win_rate": 54.8,
+            "rank": 16
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1414,
-            "win_rate": 59.1,
+            "elo": 1399,
+            "win_rate": 57.7,
+            "rank": 9
+          },
+          {
+            "arena": "models",
+            "category": "asciiart",
+            "elo": 1328,
+            "win_rate": 62.8,
             "rank": 6
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1356,
-            "win_rate": 56.9,
-            "rank": 5
+            "elo": 1411,
+            "win_rate": 55.5,
+            "rank": 9
           },
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1276,
-            "win_rate": 52.2,
-            "rank": 22
+            "elo": 1272,
+            "win_rate": 52.1,
+            "rank": 27
           },
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1395,
-            "win_rate": 59.7,
-            "rank": 4
+            "elo": 1373,
+            "win_rate": 59,
+            "rank": 9
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1334,
-            "win_rate": 60.1,
-            "rank": 3
+            "elo": 1413,
+            "win_rate": 58.2,
+            "rank": 2
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1353,
-            "win_rate": 58.1,
-            "rank": 7
+            "elo": 1336,
+            "win_rate": 55.9,
+            "rank": 9
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1312,
-            "win_rate": 54.1,
-            "rank": 11
+            "elo": 1360,
+            "win_rate": 52.4,
+            "rank": 16
           }
         ],
         "artificial_analysis": {
-          "intelligence_index": 54.6,
+          "intelligence_index": null,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 56.2,
-          "strategy_and_ops_index": 57.6,
-          "legal_index": 53.7,
-          "healthcare_and_medical_index": 52,
-          "engineering_index": 59.4,
-          "economics_index": 56.3,
+          "finance_and_accounting_index": null,
+          "strategy_and_ops_index": null,
+          "legal_index": null,
+          "healthcare_and_medical_index": null,
+          "engineering_index": 54,
+          "economics_index": null,
           "cyber_index": null,
           "openness_index": null,
           "multilingual_index": null,
-          "decision_index": null
+          "decision_index": null,
+          "coding_agent_index": 52
         }
       },
       "pricing": {
@@ -867,19 +1124,20 @@
       "benchmarks": {
         "design_arena": [],
         "artificial_analysis": {
-          "intelligence_index": 27.9,
+          "intelligence_index": 24,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 33.9,
-          "strategy_and_ops_index": 43.2,
-          "legal_index": 32.2,
-          "healthcare_and_medical_index": 34.8,
-          "engineering_index": 33.3,
-          "economics_index": 34.5,
-          "cyber_index": 52.7,
+          "finance_and_accounting_index": 35,
+          "strategy_and_ops_index": 41,
+          "legal_index": 33,
+          "healthcare_and_medical_index": 32,
+          "engineering_index": 29,
+          "economics_index": 37,
+          "cyber_index": 53,
           "openness_index": null,
           "multilingual_index": null,
-          "decision_index": 75.7
+          "decision_index": 76,
+          "coding_agent_index": 26
         }
       },
       "pricing": {
@@ -1027,19 +1285,20 @@
       "benchmarks": {
         "design_arena": [],
         "artificial_analysis": {
-          "intelligence_index": 44.2,
+          "intelligence_index": null,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 47.5,
-          "strategy_and_ops_index": 52.1,
-          "legal_index": 46.3,
-          "healthcare_and_medical_index": 45.1,
-          "engineering_index": 48.9,
-          "economics_index": 47.7,
-          "cyber_index": 36.8,
+          "finance_and_accounting_index": null,
+          "strategy_and_ops_index": null,
+          "legal_index": null,
+          "healthcare_and_medical_index": null,
+          "engineering_index": null,
+          "economics_index": null,
+          "cyber_index": 37,
           "openness_index": null,
           "multilingual_index": null,
-          "decision_index": null
+          "decision_index": null,
+          "coding_agent_index": null
         }
       },
       "pricing": {
@@ -1109,19 +1368,20 @@
       "benchmarks": {
         "design_arena": [],
         "artificial_analysis": {
-          "intelligence_index": 56.9,
+          "intelligence_index": null,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 57.4,
-          "strategy_and_ops_index": 58,
-          "legal_index": 55.7,
-          "healthcare_and_medical_index": 53.7,
-          "engineering_index": 61.8,
-          "economics_index": 57.2,
-          "cyber_index": 33.4,
+          "finance_and_accounting_index": null,
+          "strategy_and_ops_index": null,
+          "legal_index": null,
+          "healthcare_and_medical_index": null,
+          "engineering_index": null,
+          "economics_index": null,
+          "cyber_index": 33,
           "openness_index": null,
           "multilingual_index": null,
-          "decision_index": null
+          "decision_index": null,
+          "coding_agent_index": 53
         }
       },
       "pricing": {
@@ -1335,15 +1595,15 @@
       "benchmarks": {
         "design_arena": [],
         "artificial_analysis": {
-          "intelligence_index": 23.8,
+          "intelligence_index": 24,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 31.8,
-          "strategy_and_ops_index": 40.7,
-          "legal_index": 27.7,
-          "healthcare_and_medical_index": 32.4,
-          "engineering_index": 29.4,
-          "economics_index": 32.8,
+          "finance_and_accounting_index": 32,
+          "strategy_and_ops_index": 41,
+          "legal_index": 28,
+          "healthcare_and_medical_index": 32,
+          "engineering_index": 29,
+          "economics_index": 33,
           "cyber_index": null,
           "openness_index": null,
           "multilingual_index": null,
@@ -1497,15 +1757,15 @@
       "benchmarks": {
         "design_arena": [],
         "artificial_analysis": {
-          "intelligence_index": 32.3,
+          "intelligence_index": 32,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 34.6,
-          "strategy_and_ops_index": 45.1,
+          "finance_and_accounting_index": 35,
+          "strategy_and_ops_index": 45,
           "legal_index": 32,
           "healthcare_and_medical_index": 37,
-          "engineering_index": 36.6,
-          "economics_index": 35.7,
+          "engineering_index": 37,
+          "economics_index": 36,
           "cyber_index": null,
           "openness_index": null,
           "multilingual_index": null,
@@ -1585,10 +1845,10 @@
       },
       "knowledge_cutoff": "2026-02-16",
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
-        "input_cache_read": "0.0000004",
-        "input_cache_write": "0.000005",
+        "prompt": "0.000005",
+        "completion": "0.00003",
+        "input_cache_read": "0.0000005",
+        "input_cache_write": "0.00000625",
         "input_cache_write_1h": "0",
         "image": "0",
         "image_output": "0",
@@ -1601,10 +1861,10 @@
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000008",
-            "completion": "0.00003",
-            "input_cache_read": "0.0000008",
-            "input_cache_write": "0.00001"
+            "prompt": "0.00001",
+            "completion": "0.000045",
+            "input_cache_read": "0.000001",
+            "input_cache_write": "0.0000125"
           }
         ]
       }
@@ -1665,10 +1925,10 @@
         }
       },
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
-        "input_cache_read": "0.0000004",
-        "input_cache_write": "0.000005",
+        "prompt": "0.000005",
+        "completion": "0.00003",
+        "input_cache_read": "0.0000005",
+        "input_cache_write": "0.00000625",
         "input_cache_write_1h": "0",
         "image": "0",
         "image_output": "0",
@@ -1681,10 +1941,10 @@
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000008",
-            "completion": "0.00003",
-            "input_cache_read": "0.0000008",
-            "input_cache_write": "0.00001"
+            "prompt": "0.00001",
+            "completion": "0.000045",
+            "input_cache_read": "0.000001",
+            "input_cache_write": "0.0000125"
           }
         ]
       }
@@ -1867,37 +2127,37 @@
           {
             "arena": "agents",
             "category": "androidnative",
-            "elo": 1152,
+            "elo": 1130,
             "win_rate": 50.8,
-            "rank": 27
+            "rank": 32
           },
           {
             "arena": "agents",
             "category": "fullstack",
-            "elo": 1061,
+            "elo": 1138,
             "win_rate": 43,
-            "rank": 35
+            "rank": 39
           },
           {
             "arena": "agents",
             "category": "godotgamedev",
-            "elo": 1142,
-            "win_rate": 52.3,
+            "elo": 1141,
+            "win_rate": 52.4,
             "rank": 22
           },
           {
             "arena": "agents",
             "category": "htmlslides",
-            "elo": 969,
+            "elo": 970,
             "win_rate": 35.6,
             "rank": 24
           },
           {
             "arena": "agents",
             "category": "mobileapps",
-            "elo": 1130,
+            "elo": 1122,
             "win_rate": 50.4,
-            "rank": 38
+            "rank": 49
           },
           {
             "arena": "agents",
@@ -1911,70 +2171,70 @@
             "category": "python-pptxslides",
             "elo": 1152,
             "win_rate": 43.3,
-            "rank": 20
+            "rank": 19
           },
           {
             "arena": "agents",
             "category": "webapps",
-            "elo": 1091,
+            "elo": 1077,
             "win_rate": 42.6,
-            "rank": 39
+            "rank": 44
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1162,
-            "win_rate": 48.7,
-            "rank": 64
+            "elo": 1139,
+            "win_rate": 48,
+            "rank": 74
           },
           {
             "arena": "models",
             "category": "asciiart",
-            "elo": 1234,
-            "win_rate": 57.1,
-            "rank": 22
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1243,
-            "win_rate": 52.8,
-            "rank": 46
-          },
-          {
-            "arena": "models",
-            "category": "dataviz",
-            "elo": 1257,
-            "win_rate": 55.4,
-            "rank": 34
-          },
-          {
-            "arena": "models",
-            "category": "gamedev",
-            "elo": 1271,
-            "win_rate": 56,
+            "elo": 1216,
+            "win_rate": 56.6,
             "rank": 25
           },
           {
             "arena": "models",
+            "category": "codecategories",
+            "elo": 1302,
+            "win_rate": 52.3,
+            "rank": 53
+          },
+          {
+            "arena": "models",
+            "category": "dataviz",
+            "elo": 1253,
+            "win_rate": 55.1,
+            "rank": 36
+          },
+          {
+            "arena": "models",
+            "category": "gamedev",
+            "elo": 1246,
+            "win_rate": 55.6,
+            "rank": 33
+          },
+          {
+            "arena": "models",
             "category": "svg",
-            "elo": 1220,
-            "win_rate": 54.6,
-            "rank": 23
+            "elo": 1276,
+            "win_rate": 54.2,
+            "rank": 27
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1245,
-            "win_rate": 53.2,
-            "rank": 47
+            "elo": 1240,
+            "win_rate": 53.3,
+            "rank": 45
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1243,
-            "win_rate": 52.2,
-            "rank": 48
+            "elo": 1298,
+            "win_rate": 51.8,
+            "rank": 52
           }
         ]
       }
